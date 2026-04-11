@@ -1,0 +1,113 @@
+ body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff0f5; /* وردي فاتح */
+}
+
+/* الهيدر */
+header {
+    background-color: #ff69b4; /* بينك */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* النافبار */
+nav {
+    background-color: #ff8585;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fff;
+    background-color: #ff1414;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+/* المحتوى */
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* الصورة */
+img {
+    border-radius: 50%;
+    margin-top: 15px;
+    width: 200px;
+    border: 3px solid #ff6969;
+}
+
+/* الجدول */
+.contact-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.contact-table th, .contact-table td {
+    border: 1px solid #ffb6b6;
+    padding: 10px;
+    text-align: center;
+}
+
+.contact-table th {
+    background-color: #ff6969;
+    color: white;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #ff6969;
+    color: white;
+    margin-top: 20px;
+}
+.contact-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.contact-table th, .contact-table td {
+    border: 1px solid #ffb6b6;
+    padding: 12px;
+    text-align: center;
+}
+
+.contact-table th {
+    background-color: #ff6969;
+    color: white;
+}
+
+.contact-table tr:nth-child(even) {
+    background-color: #fff0f5;
+}
